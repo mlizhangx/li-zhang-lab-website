@@ -1,6 +1,4 @@
 {
-  "lab_name": "Li Zhang Lab",
-  "affiliation": "UCSF",
   "hero": {
     "eyebrow": "Li Zhang Lab · UCSF",
     "prefix": "Decoding",
@@ -17,13 +15,12 @@
     "paragraphs": [
       "Led by Dr. Li Zhang, Professor in the UCSF Department of Medicine and the Department of Epidemiology & Biostatistics, our lab builds statistical and computational methods for cancer research across epidemiology studies, basic science, clinical trials and high-throughput sequencing.",
       "We are part of the UCSF Helen Diller Family Comprehensive Cancer Center."
-    ],
-    "images": []
+    ]
   },
   "research_areas": [
     {
       "icon": "network",
-      "title": "Immunoinformatics",
+      "title": "Immuno\\ninformatics",
       "description": "Computational methods for T-cell and B-cell receptor repertoire sequencing, to understand how patients respond to cancer immunotherapy.",
       "hidden": false
     },
@@ -59,15 +56,15 @@
     },
     {
       "value": "3",
-      "suffix": "",
       "label": "Software packages"
     },
     {
       "value": "[#]",
-      "suffix": "",
       "label": "NIH-funded projects"
     }
   ],
+  "lab_name": "Li Zhang Lab",
+  "affiliation": "UCSF",
   "pages": {
     "team": {
       "title": "The people behind the methods",
@@ -89,7 +86,6 @@
   "contact": {
     "address": "550 16th Street\nSan Francisco, CA 94158",
     "email": "li.zhang@ucsf.edu",
-    "github_url": "",
     "profile_url": "https://profiles.ucsf.edu/li.zhang"
   },
   "footer_blurb": "Statistical and computational methods for cancer research at the University of California, San Francisco.",
