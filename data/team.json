@@ -4,7 +4,6 @@
     "title": "Professor, Department of Medicine and Department of Epidemiology & Biostatistics, UCSF",
     "bio": "Dr. Zhang has spent more than fifteen years applying statistical methods to medical research, from epidemiology and basic science to clinical trial design and high-throughput sequencing. Her methods work centers on cancer epidemiology and immunoinformatics. She is an associate member of the UCSF Helen Diller Family Comprehensive Cancer Center.",
     "education": "PhD in Statistics, University of Florida",
-    "photo": "",
     "email": "li.zhang@ucsf.edu",
     "profile_url": "https://profiles.ucsf.edu/li.zhang"
   },
@@ -17,24 +16,18 @@
           "name": "[Name]",
           "title": "[Title]",
           "bio": "[Short bio: background and research focus.]",
-          "photo": "",
-          "link": "",
           "show_on_home": true
         },
         {
           "name": "[Name]",
           "title": "[Title]",
           "bio": "[Short bio: background and research focus.]",
-          "photo": "",
-          "link": "",
           "show_on_home": false
         },
         {
           "name": "[Name]",
           "title": "[Title]",
           "bio": "[Short bio: background and research focus.]",
-          "photo": "",
-          "link": "",
           "show_on_home": false
         }
       ]
@@ -47,16 +40,12 @@
           "name": "[Name]",
           "title": "[Title]",
           "bio": "[Short bio: background and research focus.]",
-          "photo": "",
-          "link": "",
           "show_on_home": false
         },
         {
           "name": "[Name]",
           "title": "[Title]",
           "bio": "[Short bio: background and research focus.]",
-          "photo": "",
-          "link": "",
           "show_on_home": false
         }
       ]
@@ -66,27 +55,21 @@
       "hidden": false,
       "members": [
         {
-          "name": "[Name]",
-          "title": "[Program, year]",
+          "name": "Qiyun Li",
+          "title": "GSR, MS Clinical and Epidemiological Research Program",
           "bio": "[Short bio: background and research focus.]",
-          "photo": "",
-          "link": "",
           "show_on_home": true
         },
         {
           "name": "[Name]",
           "title": "[Program, year]",
           "bio": "[Short bio: background and research focus.]",
-          "photo": "",
-          "link": "",
           "show_on_home": false
         },
         {
           "name": "[Name]",
           "title": "[Program, year]",
           "bio": "[Short bio: background and research focus.]",
-          "photo": "",
-          "link": "",
           "show_on_home": false
         }
       ]
@@ -108,8 +91,7 @@
     {
       "name": "[Name]",
       "role": "[Role in lab]",
-      "years": "[2017–2020]",
-      "current_position": ""
+      "years": "[2017–2020]"
     },
     {
       "name": "[Name]",
