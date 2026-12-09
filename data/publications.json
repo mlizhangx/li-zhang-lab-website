@@ -1,0 +1,47 @@
+[
+  {
+    "title": "[Publication title]",
+    "authors": "[Author A], [Author B], Zhang L, [Author C]",
+    "journal": "[Journal]",
+    "year": 2025,
+    "pmid": "",
+    "doi": "",
+    "pdf": ""
+  },
+  {
+    "title": "[Publication title]",
+    "authors": "[Author A], Zhang L, [Author B]",
+    "journal": "[Journal]",
+    "year": 2025,
+    "pmid": "",
+    "doi": "",
+    "pdf": ""
+  },
+  {
+    "title": "[Publication title]",
+    "authors": "[Author A], [Author B], Zhang L",
+    "journal": "[Journal]",
+    "year": 2024,
+    "pmid": "",
+    "doi": "",
+    "pdf": ""
+  },
+  {
+    "title": "[Publication title]",
+    "authors": "Zhang L, [Author A], [Author B]",
+    "journal": "[Journal]",
+    "year": 2024,
+    "pmid": "",
+    "doi": "",
+    "pdf": ""
+  },
+  {
+    "title": "[Publication title]",
+    "authors": "[Author A], Zhang L",
+    "journal": "[Journal]",
+    "year": 2023,
+    "pmid": "",
+    "doi": "",
+    "pdf": ""
+  }
+]

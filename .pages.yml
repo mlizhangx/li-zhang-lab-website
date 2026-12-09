@@ -1,0 +1,293 @@
+# Pages CMS configuration: defines the editing forms at app.pagescms.org.
+# The sidebar follows the website, top to bottom.
+# Content lives in data/*.json; uploaded images go to media/, spreadsheets to imports/.
+
+media:
+  - name: images
+    label: Images & PDFs
+    input: media
+    output: media
+  - name: imports
+    label: Publication imports (CSV / Excel)
+    input: imports
+    output: imports
+    actions:
+      - name: import_publications
+        label: Import publications from these files
+        workflow: import-publications.yml
+        fields:
+          - name: mode
+            label: How to import
+            type: select
+            required: true
+            default: append
+            options:
+              - { label: "Add to the current list (skip duplicates)", value: append }
+              - { label: "Replace the whole list", value: replace }
+
+content:
+  # ---------------------------------------------------------------- HOME
+  - name: home
+    label: Home page
+    type: file
+    path: data/site.json
+    fields:
+      - name: hero
+        label: Top banner
+        type: object
+        fields:
+          - { name: eyebrow, label: Small line above the title, type: string }
+          - { name: prefix, label: "Title, first part (e.g. Decoding)", type: string }
+          - name: rotating_words
+            label: "Rotating words (optional: leave empty for a fixed title; one word stays still)"
+            type: string
+            list: true
+          - { name: suffix, label: "Title, last part (e.g. for cancer research)", type: string }
+          - { name: subtitle, label: Text under the title, type: text }
+      - name: about
+        label: About the lab
+        type: object
+        fields:
+          - { name: heading, label: Heading, type: string }
+          - { name: paragraphs, label: Paragraphs, type: text, list: true }
+          - name: images
+            label: "Photos (two or more fade in turn; landscape 4:3)"
+            type: image
+            list: true
+      - name: research_areas
+        label: "Research areas (cards wrap onto new rows automatically)"
+        type: object
+        list: true
+        fields:
+          - name: icon
+            label: Icon
+            type: select
+            default: network
+            options:
+              values:
+                - { value: network, label: Network }
+                - { value: globe, label: Globe }
+                - { value: trial, label: Checklist }
+                - { value: llm, label: Chat / LLM }
+                - { value: dna, label: DNA }
+                - { value: chart, label: Bar chart }
+                - { value: microscope, label: Microscope }
+                - { value: code, label: Code }
+          - { name: title, label: Title, type: string, required: true }
+          - { name: description, label: Description, type: text }
+          - { name: hidden, label: Hide this card, type: boolean, default: false }
+      - name: stats
+        label: "Numbers strip (leave empty to hide it)"
+        type: object
+        list: true
+        fields:
+          - { name: value, label: "Number (digits only to animate)", type: string }
+          - { name: suffix, label: "Suffix (e.g. +)", type: string }
+          - { name: label, label: Label, type: string }
+      - { name: lab_name, label: Lab name, type: string }
+      - { name: affiliation, label: "Affiliation (next to the logo)", type: string }
+      - name: pages
+        label: Page titles
+        type: object
+        fields:
+          - name: team
+            label: Team Members page
+            type: object
+            fields:
+              - { name: title, label: Title, type: string }
+              - { name: intro, label: Introduction, type: text }
+          - name: tools
+            label: Software & Tools page
+            type: object
+            fields:
+              - { name: title, label: Title, type: string }
+              - { name: intro, label: Introduction, type: text }
+          - name: publications
+            label: Publications page
+            type: object
+            fields:
+              - { name: title, label: Title, type: string }
+              - { name: intro, label: Introduction, type: text }
+          - name: news
+            label: News & Events page
+            type: object
+            fields:
+              - { name: title, label: Title, type: string }
+              - { name: intro, label: Introduction, type: text }
+      - name: contact
+        label: Contact (footer)
+        type: object
+        fields:
+          - { name: address, label: Address, type: text }
+          - { name: email, label: Email, type: string }
+          - { name: github_url, label: GitHub URL, type: string }
+          - { name: profile_url, label: UCSF profile URL, type: string }
+      - { name: footer_blurb, label: Footer description, type: text }
+      - { name: show_draft_note, label: Show the draft notice, type: boolean }
+
+  # ---------------------------------------------------------------- TEAM
+  - name: team
+    label: Team Members
+    type: file
+    path: data/team.json
+    fields:
+      - name: pi
+        label: Principal Investigator
+        type: object
+        fields:
+          - { name: photo, label: "Photo (portrait 4:5)", type: image }
+          - { name: name, label: Name, type: string, required: true }
+          - { name: title, label: Title, type: string }
+          - { name: bio, label: Bio, type: text }
+          - { name: education, label: "Education (optional)", type: string }
+          - { name: email, label: Email, type: string }
+          - { name: profile_url, label: Profile URL, type: string }
+      - name: groups
+        label: "Groups (add, remove or reorder, e.g. Postdoctoral Fellows, Collaborators)"
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Group name, type: string, required: true }
+          - { name: hidden, label: Hide this group, type: boolean, default: false }
+          - name: members
+            label: Members
+            type: object
+            list: true
+            fields:
+              - { name: photo, label: "Photo (portrait 4:5)", type: image }
+              - { name: name, label: Name, type: string, required: true }
+              - { name: title, label: "Title (optional)", type: string }
+              - { name: bio, label: Short bio, type: text }
+              - { name: link, label: "Profile link (name and photo link here)", type: string }
+              - { name: show_on_home, label: "Show on home page (first two ticked are shown)", type: boolean, default: false }
+      - name: alumni
+        label: Alumni
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Name, type: string, required: true }
+          - { name: role, label: Role in lab, type: string }
+          - { name: years, label: "Years (e.g. 2019–2023)", type: string }
+          - { name: current_position, label: "Current position (optional)", type: string }
+
+  # ---------------------------------------------------------------- TOOLS
+  - name: tools
+    label: Software & Tools
+    type: file
+    path: data/products.json
+    list: true
+    fields:
+      - { name: name, label: Package name, type: string, required: true }
+      - { name: slug, label: "URL name (lowercase and hyphens, e.g. package-a; don't change once live)", type: string, required: true }
+      - { name: intro_ready, label: "Introduction page is ready (otherwise shows “coming soon”)", type: boolean, default: false }
+      - { name: tagline, label: Tagline, type: text }
+      - { name: tags, label: "Tags (e.g. R package, v1.0, MIT)", type: string, list: true }
+      - { name: image, label: "Image or screenshot (optional, 16:10)", type: image }
+      - name: buttons
+        label: Buttons
+        type: object
+        fields:
+          - name: interface
+            label: Launch interface
+            type: object
+            fields:
+              - { name: show, label: Show button, type: boolean, default: true }
+              - { name: url, label: Link, type: string }
+          - name: github
+            label: GitHub
+            type: object
+            fields:
+              - { name: show, label: Show button, type: boolean, default: true }
+              - { name: url, label: Link, type: string }
+          - name: docs
+            label: Documentation
+            type: object
+            fields:
+              - { name: show, label: Show button, type: boolean, default: true }
+              - { name: url, label: Link, type: string }
+      - { name: overview, label: "Overview (blank line between paragraphs)", type: text }
+      - name: features
+        label: Key features
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Title, type: string }
+          - { name: description, label: One-sentence description, type: text }
+      - name: install
+        label: Installation steps
+        type: object
+        list: true
+        fields:
+          - { name: label, label: Step name, type: string }
+          - { name: code, label: Code, type: text }
+      - name: workflow
+        label: Workflow
+        type: object
+        fields:
+          - { name: show, label: Show the workflow section, type: boolean, default: true }
+          - name: images
+            label: Workflow images
+            type: object
+            list: true
+            fields:
+              - { name: image, label: Image, type: image }
+              - { name: caption, label: "Caption (optional)", type: string }
+      - { name: citation, label: How to cite, type: text }
+      - name: related
+        label: Related publications
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Title, type: string }
+          - { name: journal, label: Journal, type: string }
+          - { name: year, label: Year, type: string }
+          - { name: url, label: Link, type: string }
+
+  # ---------------------------------------------------------------- PUBLICATIONS
+  - name: publications
+    label: Publications
+    type: file
+    path: data/publications.json
+    list: true
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: authors, label: "Authors (e.g. Le P, Gong X, Zhang L)", type: text, required: true }
+      - { name: journal, label: Journal, type: string }
+      - { name: year, label: Year, type: number, required: true }
+      - { name: pmid, label: "PMID (optional)", type: string }
+      - { name: doi, label: "DOI (optional)", type: string }
+      - { name: pdf, label: "PDF (optional)", type: file }
+
+  # ---------------------------------------------------------------- NEWS & EVENTS
+  - name: news
+    label: News & Events
+    type: file
+    path: data/news.json
+    fields:
+      - name: events
+        label: "Events (photo carousel)"
+        type: object
+        list: true
+        fields:
+          - { name: image, label: "Photo (landscape 16:9)", type: image }
+          - { name: title, label: Title, type: string, required: true }
+          - { name: date, label: Date, type: date, required: true }
+          - { name: location, label: "Time and location", type: string }
+          - { name: summary, label: Summary, type: text }
+          - { name: link, label: "Link (optional)", type: string }
+      - name: news
+        label: "News (text table)"
+        type: object
+        list: true
+        fields:
+          - { name: headline, label: Headline, type: string, required: true }
+          - { name: year, label: Year, type: number, required: true }
+          - name: month
+            label: Month
+            type: select
+            required: true
+            options:
+              values: [January, February, March, April, May, June, July, August, September, October, November, December]
+          - { name: summary, label: Summary, type: text }
+          - { name: label, label: "Small tag (optional, e.g. Award)", type: string }
+          - { name: link, label: "Link (optional)", type: string }

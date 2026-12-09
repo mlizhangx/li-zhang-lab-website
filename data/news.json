@@ -1,0 +1,62 @@
+{
+  "events": [
+    {
+      "title": "[Event title]",
+      "date": "2026-11-15",
+      "location": "[Time · Location]",
+      "summary": "[One-line summary]",
+      "image": "",
+      "link": ""
+    },
+    {
+      "title": "[Event title]",
+      "date": "2026-10-01",
+      "location": "[Time · Location]",
+      "summary": "[One-line summary]",
+      "image": "",
+      "link": ""
+    },
+    {
+      "title": "[Event title]",
+      "date": "2027-01-20",
+      "location": "[Time · Location]",
+      "summary": "[One-line summary]",
+      "image": "",
+      "link": ""
+    }
+  ],
+  "news": [
+    {
+      "headline": "[News headline]",
+      "year": 2026,
+      "month": "December",
+      "summary": "[One-line summary]",
+      "label": "",
+      "link": ""
+    },
+    {
+      "headline": "[Award headline]",
+      "year": 2026,
+      "month": "November",
+      "summary": "[One-line summary]",
+      "label": "Award",
+      "link": ""
+    },
+    {
+      "headline": "[News headline]",
+      "year": 2026,
+      "month": "October",
+      "summary": "[One-line summary]",
+      "label": "",
+      "link": ""
+    },
+    {
+      "headline": "[News headline]",
+      "year": 2026,
+      "month": "September",
+      "summary": "[One-line summary]",
+      "label": "",
+      "link": ""
+    }
+  ]
+}

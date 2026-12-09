@@ -1,0 +1,97 @@
+{
+  "lab_name": "Li Zhang Lab",
+  "affiliation": "UCSF",
+  "hero": {
+    "eyebrow": "Li Zhang Lab · UCSF",
+    "prefix": "Decoding",
+    "rotating_words": [
+      "immune repertoires",
+      "clinical text",
+      "cancer data"
+    ],
+    "suffix": "for cancer research",
+    "subtitle": "Statistical, computational and AI methods, from immune repertoire sequencing and clinical language models to trial design, that turn cancer data into discovery."
+  },
+  "about": {
+    "heading": "Precision statistics for cancer medicine",
+    "paragraphs": [
+      "Led by Dr. Li Zhang, Professor in the UCSF Department of Medicine and the Department of Epidemiology & Biostatistics, our lab builds statistical and computational methods for cancer research across epidemiology studies, basic science, clinical trials and high-throughput sequencing.",
+      "We are part of the UCSF Helen Diller Family Comprehensive Cancer Center."
+    ],
+    "images": []
+  },
+  "research_areas": [
+    {
+      "icon": "network",
+      "title": "Immunoinformatics",
+      "description": "Computational methods for T-cell and B-cell receptor repertoire sequencing, to understand how patients respond to cancer immunotherapy.",
+      "hidden": false
+    },
+    {
+      "icon": "globe",
+      "title": "Cancer Epidemiology",
+      "description": "Statistical methods to study cancer risk, outcomes and access to care across populations, in the US and globally.",
+      "hidden": false
+    },
+    {
+      "icon": "trial",
+      "title": "Clinical Trial Design",
+      "description": "Design and analysis of cancer clinical trials, from early-phase studies to biomarker-driven endpoints.",
+      "hidden": false
+    },
+    {
+      "icon": "llm",
+      "title": "LLMs for Clinical Data",
+      "description": "Large language model pipelines that extract clinical variables, such as tumor grade, from free-text pathology reports, with multi-agent checks and an audit trail behind every result.",
+      "hidden": false
+    }
+  ],
+  "stats": [
+    {
+      "value": "100",
+      "suffix": "+",
+      "label": "Publications"
+    },
+    {
+      "value": "15",
+      "suffix": "+",
+      "label": "Years of methods research"
+    },
+    {
+      "value": "3",
+      "suffix": "",
+      "label": "Software packages"
+    },
+    {
+      "value": "[#]",
+      "suffix": "",
+      "label": "NIH-funded projects"
+    }
+  ],
+  "pages": {
+    "team": {
+      "title": "The people behind the methods",
+      "intro": "Statisticians, computational biologists and students working together on cancer research."
+    },
+    "tools": {
+      "title": "Software and tools",
+      "intro": "Open tools from the lab. Each package has an introduction page and a web interface you can launch in your browser."
+    },
+    "publications": {
+      "title": "Publications",
+      "intro": "Peer-reviewed papers from the lab and our collaborators, newest first."
+    },
+    "news": {
+      "title": "What's happening in the lab",
+      "intro": "Talks, workshops and gatherings, plus lab news, new papers and awards."
+    }
+  },
+  "contact": {
+    "address": "550 16th Street\nSan Francisco, CA 94158",
+    "email": "li.zhang@ucsf.edu",
+    "github_url": "",
+    "profile_url": "https://profiles.ucsf.edu/li.zhang"
+  },
+  "footer_blurb": "Statistical and computational methods for cancer research at the University of California, San Francisco.",
+  "show_draft_note": true
+}

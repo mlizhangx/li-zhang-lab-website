@@ -1,0 +1,269 @@
+[
+  {
+    "name": "Package A",
+    "slug": "package-a",
+    "intro_ready": true,
+    "tags": [
+      "[R package]",
+      "[v1.0]",
+      "[License]"
+    ],
+    "tagline": "[One-line tagline: what Package A does in a sentence.]",
+    "image": "",
+    "buttons": {
+      "interface": {
+        "show": true,
+        "url": ""
+      },
+      "github": {
+        "show": true,
+        "url": ""
+      },
+      "docs": {
+        "show": true,
+        "url": ""
+      }
+    },
+    "overview": "[Overview paragraph: the problem Package A solves, the methods behind it, and the kind of data and users it is built for.]",
+    "features": [
+      {
+        "title": "[Feature one]",
+        "description": "[One-sentence description]"
+      },
+      {
+        "title": "[Feature two]",
+        "description": "[One-sentence description]"
+      },
+      {
+        "title": "[Feature three]",
+        "description": "[One-sentence description]"
+      },
+      {
+        "title": "[Feature four]",
+        "description": "[One-sentence description]"
+      }
+    ],
+    "install": [
+      {
+        "label": "Install",
+        "code": "install.packages(\"packagea\")   # [or GitHub install]"
+      },
+      {
+        "label": "Load data",
+        "code": "library(packagea)\ndata <- read_input(\"[your_file]\")"
+      },
+      {
+        "label": "Run",
+        "code": "result <- run_analysis(data)   # [main function]"
+      }
+    ],
+    "workflow": {
+      "show": true,
+      "images": [
+        {
+          "image": "",
+          "caption": "[Workflow diagram caption]"
+        }
+      ]
+    },
+    "citation": "[Authors]. [Title of the methods paper]. [Journal]. [Year];[Volume]:[Pages]. doi:[DOI]",
+    "related": [
+      {
+        "title": "[Publication title]",
+        "journal": "[Journal]",
+        "year": "[Year]",
+        "url": ""
+      },
+      {
+        "title": "[Publication title]",
+        "journal": "[Journal]",
+        "year": "[Year]",
+        "url": ""
+      },
+      {
+        "title": "[Publication title]",
+        "journal": "[Journal]",
+        "year": "[Year]",
+        "url": ""
+      }
+    ]
+  },
+  {
+    "name": "Package B",
+    "slug": "package-b",
+    "intro_ready": false,
+    "tags": [
+      "[R package]",
+      "[v1.0]",
+      "[License]"
+    ],
+    "tagline": "[One-line tagline: what Package B does in a sentence.]",
+    "image": "",
+    "buttons": {
+      "interface": {
+        "show": true,
+        "url": ""
+      },
+      "github": {
+        "show": true,
+        "url": ""
+      },
+      "docs": {
+        "show": true,
+        "url": ""
+      }
+    },
+    "overview": "[Overview paragraph: the problem Package B solves, the methods behind it, and the kind of data and users it is built for.]",
+    "features": [
+      {
+        "title": "[Feature one]",
+        "description": "[One-sentence description]"
+      },
+      {
+        "title": "[Feature two]",
+        "description": "[One-sentence description]"
+      },
+      {
+        "title": "[Feature three]",
+        "description": "[One-sentence description]"
+      },
+      {
+        "title": "[Feature four]",
+        "description": "[One-sentence description]"
+      }
+    ],
+    "install": [
+      {
+        "label": "Install",
+        "code": "install.packages(\"packageb\")   # [or GitHub install]"
+      },
+      {
+        "label": "Load data",
+        "code": "library(packageb)\ndata <- read_input(\"[your_file]\")"
+      },
+      {
+        "label": "Run",
+        "code": "result <- run_analysis(data)   # [main function]"
+      }
+    ],
+    "workflow": {
+      "show": true,
+      "images": [
+        {
+          "image": "",
+          "caption": "[Workflow diagram caption]"
+        }
+      ]
+    },
+    "citation": "[Authors]. [Title of the methods paper]. [Journal]. [Year];[Volume]:[Pages]. doi:[DOI]",
+    "related": [
+      {
+        "title": "[Publication title]",
+        "journal": "[Journal]",
+        "year": "[Year]",
+        "url": ""
+      },
+      {
+        "title": "[Publication title]",
+        "journal": "[Journal]",
+        "year": "[Year]",
+        "url": ""
+      },
+      {
+        "title": "[Publication title]",
+        "journal": "[Journal]",
+        "year": "[Year]",
+        "url": ""
+      }
+    ]
+  },
+  {
+    "name": "Package C",
+    "slug": "package-c",
+    "intro_ready": false,
+    "tags": [
+      "[R package]",
+      "[v1.0]",
+      "[License]"
+    ],
+    "tagline": "[One-line tagline: what Package C does in a sentence.]",
+    "image": "",
+    "buttons": {
+      "interface": {
+        "show": true,
+        "url": ""
+      },
+      "github": {
+        "show": true,
+        "url": ""
+      },
+      "docs": {
+        "show": true,
+        "url": ""
+      }
+    },
+    "overview": "[Overview paragraph: the problem Package C solves, the methods behind it, and the kind of data and users it is built for.]",
+    "features": [
+      {
+        "title": "[Feature one]",
+        "description": "[One-sentence description]"
+      },
+      {
+        "title": "[Feature two]",
+        "description": "[One-sentence description]"
+      },
+      {
+        "title": "[Feature three]",
+        "description": "[One-sentence description]"
+      },
+      {
+        "title": "[Feature four]",
+        "description": "[One-sentence description]"
+      }
+    ],
+    "install": [
+      {
+        "label": "Install",
+        "code": "install.packages(\"packagec\")   # [or GitHub install]"
+      },
+      {
+        "label": "Load data",
+        "code": "library(packagec)\ndata <- read_input(\"[your_file]\")"
+      },
+      {
+        "label": "Run",
+        "code": "result <- run_analysis(data)   # [main function]"
+      }
+    ],
+    "workflow": {
+      "show": true,
+      "images": [
+        {
+          "image": "",
+          "caption": "[Workflow diagram caption]"
+        }
+      ]
+    },
+    "citation": "[Authors]. [Title of the methods paper]. [Journal]. [Year];[Volume]:[Pages]. doi:[DOI]",
+    "related": [
+      {
+        "title": "[Publication title]",
+        "journal": "[Journal]",
+        "year": "[Year]",
+        "url": ""
+      },
+      {
+        "title": "[Publication title]",
+        "journal": "[Journal]",
+        "year": "[Year]",
+        "url": ""
+      },
+      {
+        "title": "[Publication title]",
+        "journal": "[Journal]",
+        "year": "[Year]",
+        "url": ""
+      }
+    ]
+  }
+]
