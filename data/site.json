@@ -20,7 +20,7 @@
   "research_areas": [
     {
       "icon": "network",
-      "title": "Immuno\\ninformatics",
+      "title": "Immuno-AI",
       "description": "Computational methods for T-cell and B-cell receptor repertoire sequencing, to understand how patients respond to cancer immunotherapy.",
       "hidden": false
     },
