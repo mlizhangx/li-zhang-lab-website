@@ -2,7 +2,9 @@
 
 Reads every .csv / .xlsx / .xls file directly inside imports/, maps its columns,
 skips rows that duplicate an existing paper (same DOI, PMID, or title), and moves
-each processed file to imports/done/. Mode "replace" discards the current list first.
+each processed file to imports/done/. The categories column takes one or more
+categories separated by ";" (or "," / "|"). When a row duplicates an existing paper,
+its categories are still added to that paper, so a re-import can tag old entries. Mode "replace" discards the current list first.
 
 Usage: python scripts/import_publications.py [append|replace]
 """
@@ -19,6 +21,7 @@ ALIASES = {
     "authors": ["authors", "author", "author list"],
     "journal": ["journal", "journal/book", "source", "publication", "venue"],
     "year": ["year", "publication year", "pub year", "date"],
+    "categories": ["categories", "category", "research area", "research areas", "topic", "topics"],
     "pmid": ["pmid", "pubmed id"],
     "doi": ["doi"],
     "pdf": ["pdf", "pdf link"],
@@ -46,7 +49,9 @@ def read_rows(path):
         import openpyxl  # installed by the workflow
         wb = openpyxl.load_workbook(path, read_only=True, data_only=True)
         ws = wb.worksheets[0]
-        return [["" if c is None else c for c in row] for row in ws.iter_rows(values_only=True)]
+        rows = [["" if c is None else c for c in row] for row in ws.iter_rows(values_only=True)]
+        wb.close()
+        return rows
     return []
 
 
@@ -66,10 +71,28 @@ def to_items(rows):
             continue
         m = re.search(r"(19|20)\d{2}", rec["year"])
         rec["year"] = int(m.group(0)) if m else ""
+        rec["categories"] = split_cats(rec["categories"])
         rec["pmid"] = re.sub(r"\D", "", rec["pmid"])
         rec["doi"] = re.sub(r"^https?://(dx\.)?doi\.org/", "", rec["doi"], flags=re.I)
         out.append(rec)
     return out
+
+
+def split_cats(value):
+    out = []
+    for c in re.split(r"[;,|\n]", str(value or "")):
+        c = norm(c)
+        if c and c.lower() not in (x.lower() for x in out):
+            out.append(c)
+    return out
+
+
+def merge_cats(existing, new):
+    cats = list(existing.get("categories") or [])
+    added = [c for c in new if c.lower() not in (x.lower() for x in cats)]
+    if added:
+        existing["categories"] = cats + added
+    return bool(added)
 
 
 def ident(p):
@@ -90,11 +113,16 @@ def main():
     seen = set()
     for p in current:
         seen |= ident(p)
-    added = 0
+    added = tagged = 0
     for path in files:
         for rec in to_items(read_rows(path)):
             ids = ident(rec)
             if ids & seen:
+                if rec["categories"]:
+                    for p in current:
+                        if ident(p) & ids and merge_cats(p, rec["categories"]):
+                            tagged += 1
+                            break
                 continue
             current.append(rec)
             seen |= ids
@@ -103,7 +131,8 @@ def main():
         shutil.move(str(path), DONE / path.name)
     current.sort(key=lambda p: (-(p["year"] if isinstance(p.get("year"), int) else 0), p.get("title", "")))
     DATA.write_text(json.dumps(current, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    print(f"Added {added} publication(s) from {len(files)} file(s); {len(current)} in total.")
+    print(f"Added {added} publication(s) from {len(files)} file(s); "
+          f"added categories to {tagged} existing publication(s); {len(current)} in total.")
 
 
 if __name__ == "__main__":

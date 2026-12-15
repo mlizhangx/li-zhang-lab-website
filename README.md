@@ -24,7 +24,7 @@ The site has five sections, in navigation order:
 | **Home** | Animated network banner with a rotating headline, About the lab, Research Areas, a preview of Software & Tools with a numbers strip, a preview of the team, and the latest news |
 | **Team Members** | The principal investigator, lab members grouped by role (for example postdoctoral fellows, research staff, graduate students), and alumni |
 | **Software & Tools** | The lab's software packages. Each package has an introduction page with an overview, key features, installation steps, a workflow diagram, citation and related publications, plus links to its web interface, GitHub and documentation |
-| **Publications** | Peer-reviewed papers grouped by year, with search and links to PubMed, DOI and PDF |
+| **Publications** | Peer-reviewed papers grouped by year, with search, a publication-year range filter, a category list on the left (categories are set per paper in Pages CMS or in the import spreadsheet), and links to PubMed, DOI and PDF |
 | **News & Events** | A photo carousel of lab events and a table of lab news and awards |
 
 ## How it is built

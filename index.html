@@ -225,20 +225,54 @@ header.solid .hd{padding-top:8px;padding-bottom:8px}
 <style>
 .search{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;margin-bottom:32px}
 .search input{width:100%;min-height:52px;padding:0 20px;border-radius:999px;border:1.5px solid #B4B9BF;font:16px Lato,sans-serif;color:var(--navy);background:#fff}
-.years{flex:1 1 160px;display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start}
-.years a{min-height:44px;padding:0 18px;border-radius:999px;background:#fff;color:var(--navy);display:inline-flex;align-items:center;font-weight:700;text-decoration:none}
+.trange{background:#fff;border-radius:24px;padding:20px 24px 18px;margin-bottom:32px}
+.trange .rh{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 16px}
+.trange .rl{font-weight:700;font-size:15px}
+.trange output{font-family:Syne,Lato,sans-serif;font-weight:700;font-size:22px;color:var(--teal-t)}
+.dual{position:relative;height:44px;margin:4px 11px 0}
+.dual .trk{position:absolute;left:0;right:0;top:50%;height:6px;margin-top:-3px;border-radius:3px;background:var(--line)}
+.dual .fill{position:absolute;top:0;bottom:0;border-radius:3px;background:var(--teal)}
+.dual input{position:absolute;left:-11px;width:calc(100% + 22px);top:0;height:44px;margin:0;background:none;pointer-events:none;-webkit-appearance:none;appearance:none}
+.dual input::-webkit-slider-runnable-track{background:none;border:0}
+.dual input::-moz-range-track{background:none;border:0}
+.dual input::-webkit-slider-thumb{-webkit-appearance:none;pointer-events:auto;width:22px;height:22px;border-radius:50%;background:#fff;border:3px solid var(--navy);cursor:grab;box-shadow:0 2px 6px rgba(5,32,73,.2)}
+.dual input::-moz-range-thumb{pointer-events:auto;width:16px;height:16px;border-radius:50%;background:#fff;border:3px solid var(--navy);cursor:grab}
+.dual input:focus-visible{outline:none}
+.dual input:focus-visible::-webkit-slider-thumb{outline:3px solid #60D0DA;outline-offset:2px}
+.dual input:focus-visible::-moz-range-thumb{outline:3px solid #60D0DA;outline-offset:2px}
+.trange .ends{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chips button{min-height:36px;padding:0 14px;border-radius:999px;border:1.5px solid var(--line);background:#fff;color:var(--navy);font:700 14px Lato,sans-serif;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--pale);border-color:var(--teal)}
+.pgrid{display:grid;grid-template-columns:240px minmax(0,1fr);gap:28px 48px;align-items:start}.pgrid.nocat{grid-template-columns:minmax(0,1fr)}
+.cats{position:sticky;top:96px}
+.cats h3{font-size:14px;font-family:Lato,sans-serif;font-weight:700;color:var(--teal-t);margin:0 0 10px}
+.cats nav{display:flex;flex-direction:column;gap:8px}
+.cats button{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:44px;padding:8px 16px;border-radius:16px;border:0;background:#fff;color:var(--navy);font:700 15px/1.3 Lato,sans-serif;text-align:left;cursor:pointer}
+.cats button span{flex:none;min-width:28px;padding:1px 8px;border-radius:999px;background:var(--bg);font-size:13px;text-align:center}
+.cats button[aria-pressed=true]{background:var(--navy);color:#fff}.cats button[aria-pressed=true] span{background:rgba(255,255,255,.18)}
+.cats button.zero{opacity:.5}
+.pcount{font-size:15px;color:var(--muted);margin:0 0 6px}
 .pub{background:#fff;border-radius:18px;padding:20px 24px;margin-bottom:14px}
 .pub b{display:block;font-size:18px;line-height:1.4}.pub div{font-size:15px;color:var(--muted)}.pub nav{display:flex;flex-wrap:wrap;gap:16px;margin-top:6px;font-size:14px;font-weight:700}
+.pub .pcats{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.pub .pcats span{padding:2px 10px;border-radius:999px;background:var(--pale);color:var(--teal-d);font-size:12px;font-weight:700}
 .yr{font-size:34px;color:var(--teal-t);margin:8px 0 14px}
+@media(max-width:820px){.pgrid{grid-template-columns:minmax(0,1fr)}.cats{position:static}.cats nav{flex-direction:row;flex-wrap:wrap}.cats button{border-radius:999px}}
 </style>
 <section data-page="publications">
 <div class="ptop"><div class="wrap"><div style="font-weight:700;color:#60D0DA">Publications</div><h1 data-pt="publications"></h1><p data-pi="publications"></p></div></div>
 <div class="panel" style="background:var(--bg)"><div class="wrap">
 <div class="search"><div style="flex:1 1 360px"><label for="q" style="font-weight:700;font-size:15px;display:block;margin-bottom:8px">Search publications</label><input id="q" type="search" placeholder="Title, author, journal or year"></div>
 <a class="btn out" id="profileBtn" href="https://profiles.ucsf.edu/li.zhang">Full list on UCSF Profiles ↗</a></div>
-<div class="row" style="gap:28px 48px;align-items:flex-start">
-<nav class="years" aria-label="Jump to year" id="years"></nav>
-<div style="flex:999 1 560px" id="pubList"></div></div></div></div>
+<div class="trange" id="trange" role="group" aria-labelledby="rLbl">
+<div class="rh"><span class="rl" id="rLbl">Publication years</span><output id="rOut" aria-live="polite"></output></div>
+<div class="dual"><div class="trk"><div class="fill" id="rFill"></div></div><input type="range" id="rMin" step="1" aria-label="From year"><input type="range" id="rMax" step="1" aria-label="To year"></div>
+<div class="ends"><span id="rLo"></span><span id="rHi"></span></div>
+<div class="chips" id="rChips"></div></div>
+<div class="pgrid">
+<aside class="cats" aria-label="Filter by category"><h3>Categories</h3><nav id="cats"></nav></aside>
+<div><p class="pcount" id="pCount" aria-live="polite"></p><div id="pubList"></div></div></div></div></div>
 </section>
 </main>
 
@@ -379,14 +413,35 @@ const alHtml=al.length?`<h2 class="grp">Alumni</h2><div class="alist"><div class
 $('#teamBody').innerHTML=piHtml+groups+alHtml;};
 
 /* ---------- PUBLICATIONS ---------- */
-const renderPubs=()=>{const q=$('#q').value.trim().toLowerCase();
+const pubCats=p=>{const c=p.categories??p.category;return (Array.isArray(c)?c:String(c||'').split(/[;|,]/)).map(s=>String(s??'').trim()).filter(Boolean);};
+const PF={cat:'',lo:0,hi:0};let pubSpan=[0,0];
+const initPubs=()=>{const ys=D.publications.map(p=>parseInt(p.year,10)).filter(n=>n>0);
+const now=new Date().getFullYear(),lo=ys.length?Math.min(...ys):now,hi=ys.length?Math.max(...ys):now;pubSpan=[lo,hi];PF.lo=lo;PF.hi=hi;
+['#rMin','#rMax'].forEach(s=>{const el=$(s);el.min=lo;el.max=hi;});$('#rMin').value=lo;$('#rMax').value=hi;
+$('#rLo').textContent=lo;$('#rHi').textContent=hi;$('#trange').hidden=lo===hi;
+const pre=[['All years',lo]];[3,5,10].forEach(n=>{const f=Math.min(now,hi)-n+1;if(f>lo)pre.push([`Last ${n} years`,f]);});
+$('#rChips').innerHTML=pre.map(([l,f])=>`<button type="button" data-from="${f}">${l}</button>`).join('');paintRange();};
+const paintRange=()=>{const[lo,hi]=pubSpan,w=hi-lo||1,f=$('#rFill');f.style.left=(PF.lo-lo)/w*100+'%';f.style.right=(hi-PF.hi)/w*100+'%';
+$('#rOut').textContent=PF.lo===PF.hi?PF.lo:`${PF.lo} – ${PF.hi}`;$('#rMin').style.zIndex=PF.lo===hi?2:'';
+document.querySelectorAll('#rChips button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.from===PF.lo&&PF.hi===hi));};
+const renderPubs=()=>{const q=$('#q').value.trim().toLowerCase(),[lo,hi]=pubSpan,full=PF.lo===lo&&PF.hi===hi;
 const all=[...D.publications].sort((a,b)=>(+b.year||0)-(+a.year||0));
-const yrs=[...new Set(all.map(p=>String(p.year)))];
-$('#years').innerHTML=yrs.map(y=>`<a href="#publications" data-y="${esc(y)}">${esc(y)}</a>`).join('');
-const hit=all.filter(p=>!q||[p.title,p.authors,p.journal,p.year].join(' ').toLowerCase().includes(q));
+const inRange=p=>{const y=parseInt(p.year,10);return y>0?y>=PF.lo&&y<=PF.hi:full;};
+const base=all.filter(p=>inRange(p)&&(!q||[p.title,p.authors,p.journal,p.year,...pubCats(p)].join(' ').toLowerCase().includes(q)));
+const cmap=new Map();all.forEach(p=>pubCats(p).forEach(c=>{const k=c.toLowerCase();if(!cmap.has(k))cmap.set(k,{name:c,n:0});}));
+base.forEach(p=>new Set(pubCats(p).map(c=>c.toLowerCase())).forEach(k=>cmap.get(k).n++));
+const cats=[...cmap.entries()].sort((a,b)=>a[1].name.localeCompare(b[1].name)),anyOther=all.some(p=>!pubCats(p).length);
+if(PF.cat&&!(PF.cat==='~other'?anyOther:cmap.has(PF.cat)))PF.cat='';
+const btn=(k,name,n)=>`<button type="button" data-cat="${esc(k)}" aria-pressed="${PF.cat===k}"${n?'':' class="zero"'}>${esc(name)}<span>${n}</span></button>`;
+$('#cats').innerHTML=btn('','All publications',base.length)+cats.map(([k,v])=>btn(k,v.name,v.n)).join('')+(anyOther&&cats.length?btn('~other','Other',base.filter(p=>!pubCats(p).length).length):'');
+$('.cats').hidden=!cats.length;$('.pgrid').classList.toggle('nocat',!cats.length);
+const hit=base.filter(p=>!PF.cat||(PF.cat==='~other'?!pubCats(p).length:pubCats(p).some(c=>c.toLowerCase()===PF.cat)));
+const pl=n=>n+(n===1?' publication':' publications');
+$('#pCount').textContent=hit.length===all.length?pl(all.length):`Showing ${hit.length} of ${pl(all.length)}`;
+const yrs=[...new Set(hit.map(p=>String(p.year)))];
 const auth=a=>esc(a).replace(/Zhang L\b/g,'<strong style="color:var(--navy)">Zhang L</strong>');
-$('#pubList').innerHTML=hit.length?yrs.map(y=>{const r=hit.filter(p=>String(p.year)===y);return r.length?`<h2 class="yr" id="y${esc(y)}">${esc(y)}</h2>`+r.map(p=>{const links=[p.pmid?`<a href="https://pubmed.ncbi.nlm.nih.gov/${esc(String(p.pmid).replace(/\D/g,''))}/" target="_blank" rel="noopener">PubMed</a>`:'',p.doi?`<a href="https://doi.org/${esc(String(p.doi).replace(/^https?:\/\/(dx\.)?doi\.org\//,''))}" target="_blank" rel="noopener">DOI</a>`:'',url(p.pdf)?`<a href="${esc(url(p.pdf))}" target="_blank" rel="noopener">PDF</a>`:''].join('');
-return `<article class="pub"><b>${esc(p.title)}</b><div>${auth(p.authors)}</div><div>${[p.journal?`<em>${esc(p.journal)}</em>`:'',esc(p.year)].filter(Boolean).join(' · ')}</div>${links?`<nav>${links}</nav>`:''}</article>`;}).join(''):''}).join(''):'<p class="muted">No publications match that search.</p>';};
+$('#pubList').innerHTML=hit.length?yrs.map(y=>`<h2 class="yr">${esc(y)||'Year not listed'}</h2>`+hit.filter(p=>String(p.year)===y).map(p=>{const links=[p.pmid?`<a href="https://pubmed.ncbi.nlm.nih.gov/${esc(String(p.pmid).replace(/\D/g,''))}/" target="_blank" rel="noopener">PubMed</a>`:'',p.doi?`<a href="https://doi.org/${esc(String(p.doi).replace(/^https?:\/\/(dx\.)?doi\.org\//,''))}" target="_blank" rel="noopener">DOI</a>`:'',url(p.pdf)?`<a href="${esc(url(p.pdf))}" target="_blank" rel="noopener">PDF</a>`:''].join('');const pc=pubCats(p);
+return `<article class="pub"><b>${esc(p.title)}</b><div>${auth(p.authors)}</div><div>${[p.journal?`<em>${esc(p.journal)}</em>`:'',esc(p.year)].filter(Boolean).join(' · ')}</div>${pc.length?`<div class="pcats">${pc.map(c=>`<span>${esc(c)}</span>`).join('')}</div>`:''}${links?`<nav>${links}</nav>`:''}</article>`;}).join('')).join(''):'<p class="muted">No publications match these filters.</p>';};
 
 /* ---------- SHARED ---------- */
 const renderShared=()=>{const S=D.site,C=S.contact||{};
@@ -455,9 +510,11 @@ $('#slides').addEventListener('pointerdown',stopAuto);
 let st=0;$('#slides').addEventListener('scroll',()=>{clearTimeout(st);st=setTimeout(()=>{const el=$('#slides');const i=Math.round(el.scrollLeft/el.clientWidth);if(i!==cur){cur=i;markCur();}},120);},{passive:true});
 $('#car').addEventListener('mouseenter',()=>clearInterval(timer));$('#car').addEventListener('mouseleave',autoplay);
 $('#q').addEventListener('input',()=>{renderPubs();reveal();});
-$('#years').addEventListener('click',e=>{const a=e.target.closest('[data-y]');if(!a)return;e.preventDefault();const t=document.getElementById('y'+a.dataset.y);if(t)t.scrollIntoView({behavior:'smooth',block:'start'});});
+['#rMin','#rMax'].forEach(sel=>$(sel).addEventListener('input',()=>{let a=+$('#rMin').value,b=+$('#rMax').value;if(a>b){if(sel==='#rMin'){a=b;$('#rMin').value=a;}else{b=a;$('#rMax').value=b;}}PF.lo=a;PF.hi=b;paintRange();renderPubs();reveal();}));
+$('#rChips').addEventListener('click',e=>{const c=e.target.closest('[data-from]');if(!c)return;PF.lo=+c.dataset.from;PF.hi=pubSpan[1];$('#rMin').value=PF.lo;$('#rMax').value=PF.hi;paintRange();renderPubs();reveal();});
+$('#cats').addEventListener('click',e=>{const c=e.target.closest('[data-cat]');if(!c)return;const k=c.dataset.cat;PF.cat=PF.cat===k?'':k;renderPubs();reveal();const f=[...document.querySelectorAll('#cats [data-cat]')].find(b=>b.dataset.cat===PF.cat);if(f)f.focus();});
 
-load().then(()=>{$('#loadmsg').remove();renderShared();renderHome();renderNews();renderProducts();renderTeam();renderPubs();
+load().then(()=>{$('#loadmsg').remove();renderShared();renderHome();renderNews();renderProducts();renderTeam();initPubs();renderPubs();
 addEventListener('hashchange',show);show();twStyle();startTypewriter();startNetwork();autoplay();})
 .catch(err=>{$('#loadmsg').textContent='Could not load the site content ('+err.message+'). If you opened this file directly, serve the folder over http instead.';});
 }

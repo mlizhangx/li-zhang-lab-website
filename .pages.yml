@@ -254,6 +254,10 @@ content:
       - { name: authors, label: "Authors (e.g. Le P, Gong X, Zhang L)", type: text, required: true }
       - { name: journal, label: Journal, type: string }
       - { name: year, label: Year, type: number, required: true }
+      - name: categories
+        label: "Categories (one per entry, e.g. Immunoinformatics; spell them the same way each time, since the left-hand filter list is built from these)"
+        type: string
+        list: true
       - { name: pmid, label: "PMID (optional)", type: string }
       - { name: doi, label: "DOI (optional)", type: string }
       - { name: pdf, label: "PDF (optional)", type: file }
