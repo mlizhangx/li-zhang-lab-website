@@ -1,52 +1,32 @@
 {
   "pi": {
+    "photo": "media/e3751ced-e843-4244-ab40-7d4b8b37792f.webp",
     "name": "Li Zhang, PhD",
     "title": "Professor, Department of Medicine and Department of Epidemiology & Biostatistics, UCSF",
     "bio": "Dr. Zhang has spent more than fifteen years applying statistical methods to medical research, from epidemiology and basic science to clinical trial design and high-throughput sequencing. Her methods work centers on cancer epidemiology and immunoinformatics. She is an associate member of the UCSF Helen Diller Family Comprehensive Cancer Center.",
     "education": "PhD in Statistics, University of Florida",
-    "email": "li.zhang@ucsf.ed",
+    "email": "li.zhang@ucsf.edu",
     "profile_url": "https://profiles.ucsf.edu/li.zhang"
   },
   "groups": [
-    {
-      "name": "Postdoctoral Fellows",
-      "hidden": false,
-      "members": [
-        {
-          "name": "[Name]",
-          "title": "[Title]",
-          "bio": "[Short bio: background and research focus.]",
-          "show_on_home": true
-        },
-        {
-          "name": "[Name]",
-          "title": "[Title]",
-          "bio": "[Short bio: background and research focus.]",
-          "show_on_home": false
-        },
-        {
-          "name": "[Name]",
-          "title": "[Title]",
-          "bio": "[Short bio: background and research focus.]",
-          "show_on_home": false
-        }
-      ]
-    },
     {
       "name": "Research Staff",
       "hidden": false,
       "members": [
         {
-          "name": "[Name]",
-          "title": "[Title]",
-          "bio": "[Short bio: background and research focus.]",
-          "show_on_home": false
+          "photo": "media/dc7509fa-e79e-4df0-a688-6a19e259e342.webp",
+          "name": "Phi Le, Phd",
+          "title": "Bioinformatician/Biostatistician Specialist",
+          "bio": "Phi is a Bioinformatician/Biostatistician Specialist in the Zhang Lab at the University of California, San Francisco. His work brings together mathematics, biostatistics, bioinformatics, and deep learning to study immune function and patient responses to cancer immunotherapy. Originally trained as a mathematician, he earned his Ph.D. in Mathematics from the University of Missouri-Columbia and an M.S. in Biostatistics and Data Science from the University of Mississippi Medical Center. He applies statistical modeling and deep learning—including graph neural networks and PepTCR-Net—to integrate T-cell receptor (TCR) sequences with single-cell and spatial transcriptomic data. Through interdisciplinary collaboration, he translates complex multi-omics and immune repertoire data into actionable insights for precision oncology.",
+          "link": "https://cancer.ucsf.edu/people/le.phi",
+          "show_on_home": true
         },
         {
-          "name": "[Name]",
-          "title": "[Title]",
-          "bio": "[Short bio: background and research focus.]",
-          "show_on_home": false
+          "photo": "media/caaa6f47-5198-4da6-8efd-4da993e093a7.webp",
+          "name": "Leah Ung",
+          "title": "Specialist",
+          "bio": "Leah Ung, MS, is a member of the Division of Hematology/Oncology at the University of California, San Francisco. Her work brings together biostatistics, computational biology, and machine learning to study cancer outcomes and immune responses. She applies statistical modeling and analysis to clinical trials and complex biological data, evaluating clinical outcomes, treatment adherence, and patient-reported quality of life. Her research also includes machine learning, gene-expression analysis, and single-cell immune profiling to better understand immune function and its relationship to cancer. Through collaboration with clinical and research teams, she aims to translate complex data into meaningful insights for cancer research and patient care.",
+          "show_on_home": true
         }
       ]
     },
@@ -55,21 +35,57 @@
       "hidden": false,
       "members": [
         {
+          "photo": "media/8d664310-93e8-4698-832c-d4ebbbaaa089.webp",
           "name": "Qiyun Li",
-          "title": "GSR, MS Clinical and Epidemiological Research Program",
-          "bio": "[Short bio: background and research focus.]",
-          "show_on_home": true
-        },
-        {
-          "name": "[Name]",
-          "title": "[Program, year]",
-          "bio": "[Short bio: background and research focus.]",
+          "title": "Graduate Student Researcher",
+          "bio": "Qiyun Li, student in Clinical and Epidemiological Research MS program, has a background in mathematics and computer science. His work brings together biostatistics, data science and AI to support cancer research. He has applied statistical analysis to oncology clinical trials, including evaluating safety, efficacy and survival outcomes. His work also uses large language model workflows to automate clinical evidence synthesis and trial screening. He is interested in using AI to make clinical evidence faster to gather and easier to trust.",
           "show_on_home": false
         },
         {
-          "name": "[Name]",
-          "title": "[Program, year]",
-          "bio": "[Short bio: background and research focus.]",
+          "photo": "media/9e742497-d300-48fa-b395-e1fec03a7f96.webp",
+          "name": "Chrissie Lok",
+          "title": "Graduate Student Researcher",
+          "show_on_home": false
+        }
+      ]
+    },
+    {
+      "name": "Collaborators",
+      "hidden": false,
+      "members": [
+        {
+          "photo": "media/0cf9e116-504f-41bb-8584-dafc29559bb6.webp",
+          "name": "Bridget Keenan, MD, PhD",
+          "bio": "Dr. Keenan completed her MD and PhD at the Johns Hopkins University School of Medicine, where she focused on using cancer vaccines to overcome immune suppression in the tumor microenvironment in pancreatic cancer in the lab of Dr. Elizabeth Jaffee. She completed her Internal Medicine residency and Hematology/Oncology fellowship at UCSF. During her fellowship, she trained in both gastrointestinal oncology and cancer immunotherapy, and completed a postdoctoral fellowship in the lab of Dr. Larry Fong. She is the Co-Director of Cancer Immunotherapy Research and Clinical Translation, an early phase clinical trials program for cancer immunotherapy, and Medical Director of the Cancer Immunotherapy Clinic. She is a Co-Leader of the Helen Diller Family Comprehensive Cancer Center Cancer Immunology and Immunotherapy Program. Her research interests are in studying the mechanisms of response and resistance to immunotherapy, with a focus on gastrointestinal cancers. Clinically, she sees patients with solid tumor malignancies being treated with cutting-edge immunotherapies including cell therapies and T cell engagers.",
+          "link": "https://profiles.ucsf.edu/bridget.keenan",
+          "show_on_home": false
+        },
+        {
+          "photo": "media/65b6a05f-3137-4245-ab9f-cb291a68b035.webp",
+          "name": "David Oh, MD, PhD",
+          "bio": "I am a physician-scientist focused on developing novel immunotherapies with enhanced activity and reduced toxicity, for patients with solid cancers.\n\nClinically, I see patients in the Cancer Immunotherapy Program where I lead numerous early phase trials, with a particular focus on adoptive cell therapies for solid tumors (CAR-T and TCR). I have also led trials of intratumoral immunotherapy and next-generation cytokine therapy.\n\nIn the laboratory, I run an extramurally funded translational program focused on the role of cytotoxic immune effectors in anti-tumor responses as well as immune-related adverse events (IRAEs) after immunotherapy. This work spans high-resolution multiomic interrogation and functional validation using patient samples, as well as murine model systems.",
+          "link": "https://profiles.ucsf.edu/david.oh",
+          "show_on_home": false
+        },
+        {
+          "photo": "media/5a246a50-f895-47f5-8120-659d7fa385bf.webp",
+          "name": "Stacey A. Kenfield, ScD",
+          "bio": "Stacey A. Kenfield, ScD, is a Professor in the Departments of Urology and Epidemiology & Biostatistics at UCSF, where she serves as the Director of the Urologic Clinical and Translational Science (UCATS) Program. With over 25 years of experience in cancer epidemiology, Dr. Kenfield’s work identifies nutritional and lifestyle factors to improve prognosis and quality of life for cancer survivors. While a primary focus of her research has been prostate cancer—including seminal work on physical activity incorporated into the 2018 US Physical Activity Guidelines—her portfolio extends to other malignancies, such as colorectal cancer, bladder cancer, and benign urologic conditions.",
+          "link": "https://urology.ucsf.edu/people/stacey-kenfield",
+          "show_on_home": false
+        },
+        {
+          "photo": "media/049f441a-2024-47c3-8f4c-6d011565877b.webp",
+          "name": "Samiran Sinha, Phd",
+          "bio": "Samiran Sinha, PhD, is a Professor in the Department of Statistics at Texas A&M University, where he also previously served as Associate Head for Operations. He earned his PhD in Statistics from the University of Florida in 2004, following his BSc and MSc in Statistics from Kalyani University and Calcutta University, respectively. With over 20 years of experience in statistical methodology and biomedical research, Dr. Sinha’s work develops Bayesian parametric and nonparametric approaches, spline-based modeling, and computational tools to address complex data challenges. While a primary focus of his research is correcting for covariate measurement error, misclassification, and missing data in epidemiological and clinical studies, his portfolio also extends to high-dimensional genomic data, circadian rhythm gene expression, and survival analysis.",
+          "link": "https://artsci.tamu.edu/statistics/contact/profiles/samiran-sinha.html",
+          "show_on_home": false
+        },
+        {
+          "photo": "media/3ab608d2-fdcd-48a5-bf26-11e3d98e3223.webp",
+          "name": "Tao He, Phd",
+          "title": "https://faculty.sfsu.edu/~hetao",
+          "bio": "Tao He, PhD, is an Associate Professor of Statistics in the Department of Mathematics at San Francisco State University and an affiliated collaborator with the Department of Epidemiology & Biostatistics at UCSF. He earned dual PhDs in Statistics and Quantitative Biology from Michigan State University in 2015, following his BS and MS in Applied Mathematics from Xi'an Jiaotong University. Dr. He’s research develops high-dimensional statistical inference, non- and semi-parametric models, and statistical learning methods to uncover the genetic architecture of complex traits and diseases. While a core focus of his work spans large-scale genome-wide association studies (GWAS), quantitative trait locus (QTL) mapping, and gene-environment interactions, his portfolio also extends to next-generation sequencing, microarray data analysis, and immune repertoire modeling.",
           "show_on_home": false
         }
       ]
@@ -77,27 +93,39 @@
   ],
   "alumni": [
     {
-      "name": "[Name]",
-      "role": "[Role in lab]",
-      "years": "[2019–2023]",
-      "current_position": "[Current position]"
+      "name": "Sarah Li",
+      "role": "Graduate Student Researcher",
+      "years": "2024-2026"
     },
     {
-      "name": "[Name]",
-      "role": "[Role in lab]",
-      "years": "[2018–2022]",
-      "current_position": "[Current position]"
+      "name": "Horace Cheng",
+      "role": "Graduate Student Researcher",
+      "years": "2024-2026"
     },
     {
-      "name": "[Name]",
-      "role": "[Role in lab]",
-      "years": "[2017–2020]"
+      "name": "Zhengwei Zhang",
+      "role": "Graduate Student Researcher",
+      "years": "2024-2026"
     },
     {
-      "name": "[Name]",
-      "role": "[Role in lab]",
-      "years": "[2016–2019]",
-      "current_position": "[Current position]"
+      "name": "Amber Wu",
+      "role": "Graduate Student Researcher",
+      "years": "2024-2026"
+    },
+    {
+      "name": "Brian Neal",
+      "role": "Student Intern",
+      "years": "2022"
+    },
+    {
+      "name": "Anwen Huang",
+      "role": "Staff Research Associate",
+      "years": "2026"
+    },
+    {
+      "name": "Vanessa Chang",
+      "role": "Student Intern",
+      "years": "2026"
     }
   ]
 }
