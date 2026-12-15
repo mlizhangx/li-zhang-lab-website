@@ -21,10 +21,11 @@
           "show_on_home": true
         },
         {
+          "photo": "media/Leah-ung.jpg",
           "name": "Leah Ung",
           "title": "Specialist",
           "bio": "Leah Ung, MS, is a member of the Division of Hematology/Oncology at the University of California, San Francisco. Her work brings together biostatistics, computational biology, and machine learning to study cancer outcomes and immune responses. She applies statistical modeling and analysis to clinical trials and complex biological data, evaluating clinical outcomes, treatment adherence, and patient-reported quality of life. Her research also includes machine learning, gene-expression analysis, and single-cell immune profiling to better understand immune function and its relationship to cancer. Through collaboration with clinical and research teams, she aims to translate complex data into meaningful insights for cancer research and patient care.",
-          "show_on_home": false
+          "show_on_home": true
         }
       ]
     },
@@ -37,17 +38,11 @@
           "name": "Qiyun Li",
           "title": "Graduate Student Researcher",
           "bio": "Qiyun Li, student in Clinical and Epidemiological Research MS program, has a background in mathematics and computer science. His work brings together biostatistics, data science and AI to support cancer research. He has applied statistical analysis to oncology clinical trials, including evaluating safety, efficacy and survival outcomes. His work also uses large language model workflows to automate clinical evidence synthesis and trial screening. He is interested in using AI to make clinical evidence faster to gather and easier to trust.",
-          "show_on_home": true
-        },
-        {
-          "name": "[Name]",
-          "title": "[Program, year]",
-          "bio": "[Short bio: background and research focus.]",
           "show_on_home": false
         },
         {
-          "name": "[Name]",
-          "title": "[Program, year]",
+          "name": "Chrissie Lok",
+          "title": "Graduate Student Researcher",
           "bio": "[Short bio: background and research focus.]",
           "show_on_home": false
         }
