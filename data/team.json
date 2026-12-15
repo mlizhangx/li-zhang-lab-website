@@ -14,7 +14,7 @@
       "members": [
         {
           "photo": "media/phi-li-phd.jpg",
-          "name": "Phi Le",
+          "name": "Phi Le, Phd",
           "title": "Bioinformatician/Biostatistician Specialist",
           "bio": "Phi is a Bioinformatician/Biostatistician Specialist in the Zhang Lab at the University of California, San Francisco. His work brings together mathematics, biostatistics, bioinformatics, and deep learning to study immune function and patient responses to cancer immunotherapy. Originally trained as a mathematician, he earned his Ph.D. in Mathematics from the University of Missouri-Columbia and an M.S. in Biostatistics and Data Science from the University of Mississippi Medical Center. He applies statistical modeling and deep learning—including graph neural networks and PepTCR-Net—to integrate T-cell receptor (TCR) sequences with single-cell and spatial transcriptomic data. Through interdisciplinary collaboration, he translates complex multi-omics and immune repertoire data into actionable insights for precision oncology.",
           "link": "https://cancer.ucsf.edu/people/le.phi",
@@ -51,7 +51,24 @@
     },
     {
       "name": "Collaborators",
-      "hidden": false
+      "hidden": false,
+      "members": [
+        {
+          "name": "Bridget Keenan, MD, PhD",
+          "bio": "Dr. Keenan completed her MD and PhD at the Johns Hopkins University School of Medicine, where she focused on using cancer vaccines to overcome immune suppression in the tumor microenvironment in pancreatic cancer in the lab of Dr. Elizabeth Jaffee. She completed her Internal Medicine residency and Hematology/Oncology fellowship at UCSF. During her fellowship, she trained in both gastrointestinal oncology and cancer immunotherapy, and completed a postdoctoral fellowship in the lab of Dr. Larry Fong. She is the Co-Director of Cancer Immunotherapy Research and Clinical Translation, an early phase clinical trials program for cancer immunotherapy, and Medical Director of the Cancer Immunotherapy Clinic. She is a Co-Leader of the Helen Diller Family Comprehensive Cancer Center Cancer Immunology and Immunotherapy Program. Her research interests are in studying the mechanisms of response and resistance to immunotherapy, with a focus on gastrointestinal cancers. Clinically, she sees patients with solid tumor malignancies being treated with cutting-edge immunotherapies including cell therapies and T cell engagers.",
+          "link": "https://profiles.ucsf.edu/bridget.keenan",
+          "show_on_home": false
+        },
+        {
+          "name": "David Oh, MD, PhD",
+          "bio": "I am a physician-scientist focused on developing novel immunotherapies with enhanced activity and reduced toxicity, for patients with solid cancers.\n\nClinically, I see patients in the Cancer Immunotherapy Program where I lead numerous early phase trials, with a particular focus on adoptive cell therapies for solid tumors (CAR-T and TCR). I have also led trials of intratumoral immunotherapy and next-generation cytokine therapy.\n\nIn the laboratory, I run an extramurally funded translational program focused on the role of cytotoxic immune effectors in anti-tumor responses as well as immune-related adverse events (IRAEs) after immunotherapy. This work spans high-resolution multiomic interrogation and functional validation using patient samples, as well as murine model systems.",
+          "show_on_home": false
+        },
+        {
+          "name": "Stacey A. Kenfield, ScD",
+          "show_on_home": false
+        }
+      ]
     }
   ],
   "alumni": [
