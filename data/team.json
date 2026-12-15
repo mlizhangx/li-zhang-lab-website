@@ -84,6 +84,7 @@
         {
           "photo": "media/3ab608d2-fdcd-48a5-bf26-11e3d98e3223.webp",
           "name": "Tao He, Phd",
+          "title": "https://faculty.sfsu.edu/~hetao",
           "bio": "Tao He, PhD, is an Associate Professor of Statistics in the Department of Mathematics at San Francisco State University and an affiliated collaborator with the Department of Epidemiology & Biostatistics at UCSF. He earned dual PhDs in Statistics and Quantitative Biology from Michigan State University in 2015, following his BS and MS in Applied Mathematics from Xi'an Jiaotong University. Dr. He’s research develops high-dimensional statistical inference, non- and semi-parametric models, and statistical learning methods to uncover the genetic architecture of complex traits and diseases. While a core focus of his work spans large-scale genome-wide association studies (GWAS), quantitative trait locus (QTL) mapping, and gene-environment interactions, his portfolio also extends to next-generation sequencing, microarray data analysis, and immune repertoire modeling.",
           "show_on_home": false
         }
