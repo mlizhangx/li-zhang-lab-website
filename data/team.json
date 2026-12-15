@@ -62,10 +62,13 @@
         {
           "name": "David Oh, MD, PhD",
           "bio": "I am a physician-scientist focused on developing novel immunotherapies with enhanced activity and reduced toxicity, for patients with solid cancers.\n\nClinically, I see patients in the Cancer Immunotherapy Program where I lead numerous early phase trials, with a particular focus on adoptive cell therapies for solid tumors (CAR-T and TCR). I have also led trials of intratumoral immunotherapy and next-generation cytokine therapy.\n\nIn the laboratory, I run an extramurally funded translational program focused on the role of cytotoxic immune effectors in anti-tumor responses as well as immune-related adverse events (IRAEs) after immunotherapy. This work spans high-resolution multiomic interrogation and functional validation using patient samples, as well as murine model systems.",
+          "link": "https://profiles.ucsf.edu/david.oh",
           "show_on_home": false
         },
         {
           "name": "Stacey A. Kenfield, ScD",
+          "bio": "Stacey A. Kenfield, ScD, is a Professor in the Departments of Urology and Epidemiology & Biostatistics at UCSF, where she serves as the Director of the Urologic Clinical and Translational Science (UCATS) Program. With over 25 years of experience in cancer epidemiology, Dr. Kenfield’s work identifies nutritional and lifestyle factors to improve prognosis and quality of life for cancer survivors. While a primary focus of her research has been prostate cancer—including seminal work on physical activity incorporated into the 2018 US Physical Activity Guidelines—her portfolio extends to other malignancies, such as colorectal cancer, bladder cancer, and benign urologic conditions.",
+          "link": "https://urology.ucsf.edu/people/stacey-kenfield",
           "show_on_home": false
         }
       ]
