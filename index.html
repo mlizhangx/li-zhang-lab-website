@@ -542,7 +542,7 @@ $('#q').addEventListener('input',()=>{renderPubs();reveal();});
 $('#rChips').addEventListener('click',e=>{const c=e.target.closest('[data-from]');if(!c)return;PF.lo=+c.dataset.from;PF.hi=pubSpan[1];$('#rMin').value=PF.lo;$('#rMax').value=PF.hi;paintRange();renderPubs();reveal();});
 $('#cats').addEventListener('click',e=>{const c=e.target.closest('[data-cat]');if(!c)return;const k=c.dataset.cat;PF.cat=PF.cat===k?'':k;renderPubs();reveal();const f=[...document.querySelectorAll('#cats [data-cat]')].find(b=>b.dataset.cat===PF.cat);if(f)f.focus();});
 
-load().then(()=>{$('#loadmsg').remove();renderShared();renderHome();renderNews();renderProducts();renderTeam();renderPubs();
+load().then(()=>{$('#loadmsg').remove();renderShared();renderHome();renderNews();renderProducts();renderTeam();initPubs();renderPubs();
 addEventListener('hashchange',show);show();requestAnimationFrame(()=>requestAnimationFrame(()=>$('#heroH1').classList.add('in')));startFlip();startNetwork($('#net'),$('#hero'),$('#aboutPanel'));startNetwork($('#net2'),$('#statband'),$('#teamPanel'));autoplay();})
 .catch(err=>{$('#loadmsg').textContent='Could not load the site content ('+err.message+'). If you opened this file directly, serve the folder over http instead.';});
 }
