@@ -41,9 +41,10 @@
           "show_on_home": false
         },
         {
+          "photo": "media/1709971658485.jpg",
           "name": "Chrissie Lok",
           "title": "Graduate Student Researcher",
-          "bio": "[Short bio: background and research focus.]",
+          "bio": "TODO",
           "show_on_home": false
         }
       ]
