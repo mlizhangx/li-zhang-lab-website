@@ -108,8 +108,22 @@
     {
       "name": "Amber Wu",
       "role": "Graduate Student Researcher",
-      "years": "2024-2026",
-      "current_position": "[Current position]"
+      "years": "2024-2026"
+    },
+    {
+      "name": "Brian Neal",
+      "role": "Summer Intern",
+      "years": "2022"
+    },
+    {
+      "name": "Anwen Huang",
+      "role": "Staff Research Associate",
+      "years": "2026"
+    },
+    {
+      "name": "Vanessa Chang",
+      "role": "Summer Intern",
+      "years": "2026"
     }
   ]
 }
