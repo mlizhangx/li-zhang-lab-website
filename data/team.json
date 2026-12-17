@@ -14,10 +14,10 @@
       "hidden": false,
       "members": [
         {
-          "photo": "media/dc7509fa-e79e-4df0-a688-6a19e259e342.webp",
+          "photo": "media/CROPPED-photo 2.JPG",
           "name": "Phi Le, Phd",
           "title": "Bioinformatician/Biostatistician Specialist",
-          "bio": "Phi is a Bioinformatician/Biostatistician Specialist in the Zhang Lab at the University of California, San Francisco. His work brings together mathematics, biostatistics, bioinformatics, and deep learning to study immune function and patient responses to cancer immunotherapy. Originally trained as a mathematician, he earned his Ph.D. in Mathematics from the University of Missouri-Columbia and an M.S. in Biostatistics and Data Science from the University of Mississippi Medical Center. He applies statistical modeling and deep learning—including graph neural networks and PepTCR-Net—to integrate T-cell receptor (TCR) sequences with single-cell and spatial transcriptomic data. Through interdisciplinary collaboration, he translates complex multi-omics and immune repertoire data into actionable insights for precision oncology.",
+          "bio": "Phi is a researcher in computational biology and data science with expertise in multi-omics integration, single-cell and spatial transcriptomics, and artificial intelligence for precision medicine. He develops innovative computational frameworks to uncover disease mechanisms, identify biomarkers, and improve patient outcome prediction. His research combines mathematical modeling, machine learning, and large-scale biological data analysis to advance cancer immunotherapy and translational biomedical research.",
           "link": "https://cancer.ucsf.edu/people/le.phi",
           "show_on_home": true
         },
