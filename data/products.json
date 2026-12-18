@@ -56,7 +56,7 @@
       }
     ],
     "workflow": {
-      "show": true
+      "show": false
     },
     "citation": "Li Zhang Lab. ITGAP: Integrated TCR-Gene-Antigen Prediction. Available at https://github.com/mlizhangx/ITGAP and https://pypi.org/project/itgap/.",
     "related": [
@@ -94,7 +94,7 @@
       },
       "docs": {
         "show": true,
-        "url": "https://mlizhangx.github.io/Pep-TCRNet/"
+        "url": "https://pypi.org/project/peptcrnet/"
       }
     },
     "overview": "PepTCR-Net predicts which peptide antigen a T-cell receptor is most likely to recognize using a two-step deep learning framework: sequence embeddings with Atchley factors and encoder–decoder models, optionally paired with GraphSAGE node embeddings and a Bayesian feedforward neural network for uncertainty-aware multi-class prediction.\n\nThe pip package installs the code; pretrained model weights (~283 MB) are downloaded separately from Zenodo. Default scenario 16 uses encoder–decoder + HLA + V/J features. Requires Python 3.8–3.12.",
@@ -131,7 +131,7 @@
       }
     ],
     "workflow": {
-      "show": true
+      "show": false
     },
     "citation": "Le P, Ung L, Yang H, Huang A, He T, Bruno P, Oh DY, Keenan BP, Zhang L. PepTCR-Net: prediction of multi-class antigen peptides by T-cell receptor sequences with deep learning. Briefings in Bioinformatics. 2025;26(4):bbaf351. doi:10.1093/bib/bbaf351",
     "related": [
