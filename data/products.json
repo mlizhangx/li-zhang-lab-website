@@ -11,7 +11,7 @@
     ],
     "buttons": {
       "interface": {
-        "show": true
+        "show": false
       },
       "github": {
         "show": true,
@@ -86,7 +86,7 @@
     ],
     "buttons": {
       "interface": {
-        "show": true
+        "show": false
       },
       "github": {
         "show": true,
