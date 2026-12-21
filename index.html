@@ -44,8 +44,6 @@ a{color:var(--cta)}img{display:block;max-width:100%}
 <body>
 
 <style>
-.draft{position:fixed;left:16px;bottom:16px;z-index:20;display:flex;align-items:center;gap:6px;max-width:calc(100% - 32px);background:#FFF3D6;color:#5A3E00;font-size:14px;padding:6px 6px 6px 16px;border-radius:999px;box-shadow:0 8px 24px rgba(5,32,73,.2)}
-.draft button{width:36px;height:36px;border:0;border-radius:50%;background:transparent;color:inherit;font-size:20px;cursor:pointer}
 header{position:fixed;top:0;left:0;right:0;z-index:10;color:#fff;background:rgba(5,32,73,.3);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);transition:background .35s,box-shadow .35s}
 header.solid{background:var(--navy);box-shadow:0 6px 24px rgba(5,32,73,.25)}
 .hd{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:18px;padding-bottom:18px;transition:padding .35s}
@@ -60,7 +58,6 @@ header.solid .hd{padding-top:8px;padding-bottom:8px}
 .nav{display:none;position:absolute;left:16px;right:16px;top:100%;flex-direction:column;border-radius:20px;background:var(--navy);padding:10px}.nav.open{display:flex}.nav a{border-radius:12px}}
 .loadmsg{padding:200px 24px;text-align:center;color:var(--muted)}
 </style>
-<!-- <div class="draft" id="draft" role="note" hidden>Draft for review · photos and bracketed text are placeholders<button type="button" id="draftX" aria-label="Hide note">×</button></div> -->
 <header>
 <div class="wrap hd">
 <a class="logo" href="#home" id="logo">Li Zhang <span>Lab</span><small>UCSF</small></a>
@@ -481,7 +478,6 @@ $('#fMail').innerHTML=C.email?`<a href="mailto:${esc(C.email)}">${esc(C.email)}<
 $('#fRes').innerHTML=(url(C.github_url)?`<a href="${esc(url(C.github_url))}" target="_blank" rel="noopener">GitHub</a>`:'')+(url(C.profile_url)?`<a href="${esc(url(C.profile_url))}" target="_blank" rel="noopener">UCSF Profiles</a>`:'')+'<a href="#team">Join the lab</a>';
 if(url(C.profile_url))$('#profileBtn').href=url(C.profile_url);
 $('#fCopy').textContent=`© ${new Date().getFullYear()} ${S.lab_name||''} · University of California, San Francisco`;
-if(S.show_draft_note)$('#draft').hidden=false;
 document.querySelectorAll('a[data-k="news"]').forEach(a=>a.hidden=!D.newsOn);$('#homeNewsPanel').hidden=!D.newsOn;};
 
 /* ---------- MOTION ---------- */
@@ -496,7 +492,6 @@ document.querySelectorAll('[data-page].on '+sel).forEach(el=>{if(el.classList.co
 if(el.closest('.row,.rlist')){const i=[...el.parentElement.children].indexOf(el);el.style.transitionDelay=Math.min(i,5)*90+'ms';}
 if(reduce){el.classList.add('in');el.querySelectorAll('[data-to]').forEach(countUp);}else io.observe(el);});};
 const hdr=document.querySelector('header');const onScroll=()=>hdr.classList.toggle('solid',scrollY>40);addEventListener('scroll',onScroll,{passive:true});
-$('#draftX').addEventListener('click',()=>$('#draft').remove());
 
 const startFlip=()=>{const tw=$('#tw'),words=(D.site.hero.rotating_words||[]).map(w=>String(w||'').trim()).filter(Boolean);if(reduce||words.length<2||!tw)return;let wi=0;
 const T='transform .5s cubic-bezier(.6,0,.2,1),opacity .5s ease';

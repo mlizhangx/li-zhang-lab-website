@@ -123,7 +123,6 @@ content:
           - { name: github_url, label: GitHub URL, type: string }
           - { name: profile_url, label: UCSF profile URL, type: string }
       - { name: footer_blurb, label: Footer description, type: text }
-      - { name: show_draft_note, label: Show the draft notice, type: boolean }
 
   # ---------------------------------------------------------------- TEAM
   - name: team
