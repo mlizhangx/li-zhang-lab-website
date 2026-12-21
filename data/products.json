@@ -1,268 +1,238 @@
 [
   {
-    "name": "Package A",
-    "slug": "package-a",
+    "name": "ITGAP",
+    "slug": "itgap",
     "intro_ready": true,
+    "tagline": "Integrated TCR–gene–antigen prediction: build TCR–peptide datasets from 10x Genomics CD8+ multi-omics and train models that combine GEX, V/J usage, and CDR3 sequence.",
     "tags": [
-      "[R package]",
-      "[v1.0]",
-      "[License]"
+      "Python package",
+      "v0.1.0",
+      "MIT"
     ],
-    "tagline": "[One-line tagline: what Package A does in a sentence.]",
-    "image": "",
     "buttons": {
       "interface": {
-        "show": true,
-        "url": ""
+        "show": false
       },
       "github": {
         "show": true,
-        "url": ""
+        "url": "https://github.com/mlizhangx/ITGAP"
       },
       "docs": {
         "show": true,
-        "url": ""
+        "url": "https://pypi.org/project/itgap/"
       }
     },
-    "overview": "[Overview paragraph: the problem Package A solves, the methods behind it, and the kind of data and users it is built for.]",
+    "overview": "ITGAP (Integrated TCR-Gene-Antigen Prediction) is a Python package for computational immunology workflows that start from 10x Genomics CD8+ T-cell multi-omics data.\n\nIt helps construct TCR–peptide training sets (including two-stage synthetic negative sampling), encode sequences with Atchley factors, and train recognition models that integrate gene expression (GEX), V/J gene usage, and CDR3 sequence information—along with residual-MLP classifiers, sklearn baselines, and evaluation helpers.",
     "features": [
       {
-        "title": "[Feature one]",
-        "description": "[One-sentence description]"
+        "title": "Negative sampling for TCR–peptide pairs",
+        "description": "NegativeSamplingTool builds labeled datasets from the 10x CD8+ multi-omics benchmark with configurable negative ratios."
       },
       {
-        "title": "[Feature two]",
-        "description": "[One-sentence description]"
+        "title": "Sequence + V/J + GEX integration",
+        "description": "Atchley-based sequence encoding, autoencoder / encoder–decoder fusion, and residual-MLP classifiers for antigen recognition."
       },
       {
-        "title": "[Feature three]",
-        "description": "[One-sentence description]"
+        "title": "Lightweight core, optional deep learning",
+        "description": "Core install needs only NumPy, pandas, scikit-learn, and matplotlib; optional extras add Scanpy/AnnData and TensorFlow."
       },
       {
-        "title": "[Feature four]",
-        "description": "[One-sentence description]"
+        "title": "CLI and example notebooks",
+        "description": "Console script itgap-negative-sampling plus end-to-end notebooks for data prep and α/β TCR prediction."
       }
     ],
     "install": [
       {
-        "label": "Install",
-        "code": "install.packages(\"packagea\")   # [or GitHub install]"
+        "label": "Install from PyPI",
+        "code": "pip install itgap\n# optional:\npip install 'itgap[gex]'   # Scanpy + AnnData\npip install 'itgap[tf]'    # TensorFlow\npip install 'itgap[all]'   # everything"
       },
       {
-        "label": "Load data",
-        "code": "library(packagea)\ndata <- read_input(\"[your_file]\")"
+        "label": "Build a negative-sampled dataset",
+        "code": "from itgap import NegativeSamplingTool\n\ntool = NegativeSamplingTool(\n    data_dir=\"path/to/10x\",  # merge_gex_all_donors_all_peptides_meta.h5ad\n    negative_ratio=3.0,\n    random_seed=42,\n)\nresult = tool.create_combined_dataset(negative_ratio=3.0)"
       },
       {
-        "label": "Run",
-        "code": "result <- run_analysis(data)   # [main function]"
+        "label": "Train a residual-MLP classifier",
+        "code": "from itgap import load_atchley, build_residual_mlp, compile_and_train, evaluate_classifier\n\nword_vectors, aa_idx = load_atchley()\nmodel = build_residual_mlp(input_dim=X_train.shape[1])\nhistory = compile_and_train(model, X_train, y_train, X_val, y_val, epochs=50)\nmetrics = evaluate_classifier(model, X_test, y_test)"
       }
     ],
     "workflow": {
-      "show": true,
-      "images": [
-        {
-          "image": "",
-          "caption": "[Workflow diagram caption]"
-        }
-      ]
+      "show": false
     },
-    "citation": "[Authors]. [Title of the methods paper]. [Journal]. [Year];[Volume]:[Pages]. doi:[DOI]",
+    "citation": "Li Zhang Lab. ITGAP: Integrated TCR-Gene-Antigen Prediction. Available at https://github.com/mlizhangx/ITGAP and https://pypi.org/project/itgap/.",
     "related": [
       {
-        "title": "[Publication title]",
-        "journal": "[Journal]",
-        "year": "[Year]",
-        "url": ""
+        "title": "ITGAP on PyPI",
+        "journal": "Python Package Index",
+        "year": "2025",
+        "url": "https://pypi.org/project/itgap/"
       },
       {
-        "title": "[Publication title]",
-        "journal": "[Journal]",
-        "year": "[Year]",
-        "url": ""
-      },
-      {
-        "title": "[Publication title]",
-        "journal": "[Journal]",
-        "year": "[Year]",
-        "url": ""
+        "title": "ITGAP source repository",
+        "journal": "GitHub",
+        "year": "2025",
+        "url": "https://github.com/mlizhangx/ITGAP"
       }
     ]
   },
   {
-    "name": "Package B",
-    "slug": "package-b",
-    "intro_ready": false,
+    "name": "PepTCR-Net",
+    "slug": "peptcrnet",
+    "intro_ready": true,
+    "tagline": "Deep learning for multi-class TCR–peptide recognition with uncertainty quantification, pretrained checkpoints, and GraphSAGE-ready scenarios.",
     "tags": [
-      "[R package]",
-      "[v1.0]",
-      "[License]"
+      "Python package",
+      "v1.3.0",
+      "MIT"
     ],
-    "tagline": "[One-line tagline: what Package B does in a sentence.]",
-    "image": "",
     "buttons": {
       "interface": {
-        "show": true,
-        "url": ""
+        "show": false
       },
       "github": {
         "show": true,
-        "url": ""
+        "url": "https://github.com/mlizhangx/Pep-TCRNet"
       },
       "docs": {
         "show": true,
-        "url": ""
+        "url": "https://pypi.org/project/peptcrnet/"
       }
     },
-    "overview": "[Overview paragraph: the problem Package B solves, the methods behind it, and the kind of data and users it is built for.]",
+    "overview": "PepTCR-Net predicts which peptide antigen a T-cell receptor is most likely to recognize using a two-step deep learning framework: sequence embeddings with Atchley factors and encoder–decoder models, optionally paired with GraphSAGE node embeddings and a Bayesian feedforward neural network for uncertainty-aware multi-class prediction.\n\nThe pip package installs the code; pretrained model weights (~283 MB) are downloaded separately from Zenodo. Default scenario 16 uses encoder–decoder + HLA + V/J features. Requires Python 3.8–3.12.",
     "features": [
       {
-        "title": "[Feature one]",
-        "description": "[One-sentence description]"
+        "title": "One-line and batch prediction",
+        "description": "quick_predict and predict_from_file assign TCRs to peptides from a fixed vocabulary (top-5 by default; larger top-k with matching checkpoints)."
       },
       {
-        "title": "[Feature two]",
-        "description": "[One-sentence description]"
+        "title": "Pretrained Zenodo checkpoints",
+        "description": "peptcrnet-download-models fetches weights and Atchley resources to ~/.peptcrnet/; verify with peptcrnet-verify (~0.89 accuracy on held-out TCRs)."
       },
       {
-        "title": "[Feature three]",
-        "description": "[One-sentence description]"
+        "title": "Uncertainty-aware multi-class models",
+        "description": "Bayesian FNN outputs support ranked peptide assignments with uncertainty for in-distribution antigens."
       },
       {
-        "title": "[Feature four]",
-        "description": "[One-sentence description]"
+        "title": "Train on custom peptides",
+        "description": "PepTCRNetTrainer fits new classifiers when your peptides fall outside the pretrained vocabulary."
       }
     ],
     "install": [
       {
         "label": "Install",
-        "code": "install.packages(\"packageb\")   # [or GitHub install]"
+        "code": "pip install -U peptcrnet\npeptcrnet-download-models   # ~283 MB from Zenodo → ~/.peptcrnet/\npeptcrnet-verify\npeptcrnet-demo"
       },
       {
-        "label": "Load data",
-        "code": "library(packageb)\ndata <- read_input(\"[your_file]\")"
+        "label": "Predict TCR–peptide pairs",
+        "code": "from peptcrnet import quick_predict\n\nresults = quick_predict(\n    tcr_sequences=[\"CASSLAPGATNEKLFF\", \"CASSLKPSYNEQFF\"],\n    mhc_alleles=[\"HLA-A*02:01\", \"HLA-A*02:01\"],\n    v_genes=[\"TRBV19\", \"TRBV7-9\"],\n    j_genes=[\"TRBJ1-4\", \"TRBJ2-3\"],\n    scenario=16,\n)"
       },
       {
-        "label": "Run",
-        "code": "result <- run_analysis(data)   # [main function]"
+        "label": "Optional extras",
+        "code": "pip install \"peptcrnet[network]\"    # GraphSAGE scenarios\npip install \"peptcrnet[analysis]\"   # UMAP / HDBSCAN helpers\npip install \"peptcrnet[notebooks]\"  # demo notebooks"
       }
     ],
     "workflow": {
-      "show": true,
-      "images": [
-        {
-          "image": "",
-          "caption": "[Workflow diagram caption]"
-        }
-      ]
+      "show": false
     },
-    "citation": "[Authors]. [Title of the methods paper]. [Journal]. [Year];[Volume]:[Pages]. doi:[DOI]",
+    "citation": "Le P, Ung L, Yang H, Huang A, He T, Bruno P, Oh DY, Keenan BP, Zhang L. PepTCR-Net: prediction of multi-class antigen peptides by T-cell receptor sequences with deep learning. Briefings in Bioinformatics. 2025;26(4):bbaf351. doi:10.1093/bib/bbaf351",
     "related": [
       {
-        "title": "[Publication title]",
-        "journal": "[Journal]",
-        "year": "[Year]",
-        "url": ""
+        "title": "PepTCR-Net: prediction of multi-class antigen peptides by T-cell receptor sequences with deep learning",
+        "journal": "Briefings in Bioinformatics",
+        "year": "2025",
+        "url": "https://doi.org/10.1093/bib/bbaf351"
       },
       {
-        "title": "[Publication title]",
-        "journal": "[Journal]",
-        "year": "[Year]",
-        "url": ""
+        "title": "PepTCR-Net pretrained checkpoints",
+        "journal": "Zenodo",
+        "year": "2024",
+        "url": "https://doi.org/10.5281/zenodo.14194846"
       },
       {
-        "title": "[Publication title]",
-        "journal": "[Journal]",
-        "year": "[Year]",
-        "url": ""
+        "title": "PepTCR-Net on PyPI",
+        "journal": "Python Package Index",
+        "year": "2025",
+        "url": "https://pypi.org/project/peptcrnet/"
       }
     ]
   },
   {
-    "name": "Package C",
-    "slug": "package-c",
-    "intro_ready": false,
+    "name": "NAIR",
+    "slug": "nair",
+    "intro_ready": true,
+    "tagline": "Network Analysis of Immune Repertoire: build sequence-similarity graphs from TCR/BCR AIRR-seq data and link clusters and clones to clinical outcomes.",
     "tags": [
-      "[R package]",
-      "[v1.0]",
-      "[License]"
+      "R package",
+      "AIRR-seq",
+      "TCR/BCR"
     ],
-    "tagline": "[One-line tagline: what Package C does in a sentence.]",
-    "image": "",
     "buttons": {
       "interface": {
-        "show": true,
-        "url": ""
+        "show": false
       },
       "github": {
         "show": true,
-        "url": ""
+        "url": "https://github.com/mlizhangx/Network-Analysis-for-Repertoire-Sequencing-"
       },
       "docs": {
         "show": true,
-        "url": ""
+        "url": "https://mlizhangx.github.io/Network-Analysis-for-Repertoire-Sequencing-/"
       }
     },
-    "overview": "[Overview paragraph: the problem Package C solves, the methods behind it, and the kind of data and users it is built for.]",
+    "overview": "NAIR (Network Analysis of Immune Repertoire) is an R package for constructing and analyzing sequence-similarity networks from adaptive immune receptor sequencing (AIRR-seq)—primarily TCR and BCR repertoires.\n\nIt filters repertoire tables, builds graphs with bounded Hamming or Levenshtein distance, computes node/cluster/network statistics, finds public and outcome-associated clusters across samples, and returns igraph objects, adjacency matrices, metadata tables, and plots. Methods combine similarity graphs, clustering, mixed models, Atchley physicochemical encodings, and Bayes factors linking generation probability (p_gen) with clonal abundance.\n\nNote: NAIR has been removed from CRAN; install from GitHub (compiling from source may require system build tools).",
     "features": [
       {
-        "title": "[Feature one]",
-        "description": "[One-sentence description]"
+        "title": "Single-repertoire network analysis",
+        "description": "buildRepSeqNetwork() / buildNet() construct similarity graphs and summarize nodes, clusters, and whole-network metrics."
       },
       {
-        "title": "[Feature two]",
-        "description": "[One-sentence description]"
+        "title": "Public and associated clusters",
+        "description": "findPublicClusters(), buildPublicClusterNetwork(), findAssociatedSeqs(), and related helpers search shared or outcome-linked TCR/BCR clusters."
       },
       {
-        "title": "[Feature three]",
-        "description": "[One-sentence description]"
+        "title": "Bounded sequence distances",
+        "description": "hamDistBounded() and levDistBounded() support efficient Hamming and Levenshtein neighborhood search."
       },
       {
-        "title": "[Feature four]",
-        "description": "[One-sentence description]"
+        "title": "Visualization and neighborhood tools",
+        "description": "getNeighborhood(), aggregateIdenticalClones(), addClusterStats(), addNodeStats(), and addPlots() support inspection and metadata-colored plots."
       }
     ],
     "install": [
       {
-        "label": "Install",
-        "code": "install.packages(\"packagec\")   # [or GitHub install]"
+        "label": "Install from GitHub",
+        "code": "devtools::install_github(\n  \"mlizhangx/Network-Analysis-for-Repertoire-Sequencing-\",\n  dependencies = TRUE,\n  build_vignettes = TRUE\n)"
       },
       {
-        "label": "Load data",
-        "code": "library(packagec)\ndata <- read_input(\"[your_file]\")"
+        "label": "Build a repertoire network",
+        "code": "library(NAIR)\n\nnet <- buildRepSeqNetwork(\n  data,                    # AIRR-seq table\n  seq_col = \"cdr3_aa\",     # sequence column\n  dist_type = \"hamming\",   # or \"levenshtein\"\n  dist_cutoff = 1\n)"
       },
       {
-        "label": "Run",
-        "code": "result <- run_analysis(data)   # [main function]"
+        "label": "Find public clusters across samples",
+        "code": "# See package vignettes for multi-sample workflows:\n# combineSamples(), findPublicClusters(),\n# buildPublicClusterNetwork(), findAssociatedClones()"
       }
     ],
     "workflow": {
-      "show": true,
-      "images": [
-        {
-          "image": "",
-          "caption": "[Workflow diagram caption]"
-        }
-      ]
+      "show": false
     },
-    "citation": "[Authors]. [Title of the methods paper]. [Journal]. [Year];[Volume]:[Pages]. doi:[DOI]",
+    "citation": "Yang H, Cham J, Neal BP, Fan Z, He T, Zhang L. NAIR: Network Analysis of Immune Repertoire. Frontiers in Immunology. 2023;14:1181825. doi:10.3389/fimmu.2023.1181825",
     "related": [
       {
-        "title": "[Publication title]",
-        "journal": "[Journal]",
-        "year": "[Year]",
-        "url": ""
+        "title": "NAIR: Network Analysis of Immune Repertoire",
+        "journal": "Frontiers in Immunology",
+        "year": "2023",
+        "url": "https://doi.org/10.3389/fimmu.2023.1181825"
+      },
+      {
+        "title": "NAIR documentation site",
+        "journal": "pkgdown",
+        "year": "2023",
+        "url": "https://mlizhangx.github.io/Network-Analysis-for-Repertoire-Sequencing-/"
       },
       {
         "title": "[Publication title]",
-        "journal": "[Journal]",
-        "year": "[Year]",
-        "url": ""
-      },
-      {
-        "title": "[Publication title]",
-        "journal": "[Journal]",
-        "year": "[Year]",
-        "url": ""
+        "journal": "NAIR docs",
+        "year": "2023",
+        "url": "https://mlizhangx.github.io/Network-Analysis-for-Repertoire-Sequencing-/articles/public_clusters.html"
       }
     ]
   }
