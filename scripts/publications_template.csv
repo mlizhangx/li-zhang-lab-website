@@ -1,2 +1,4 @@
 title,authors,journal,year,categories,pmid,doi,pdf
-[Publication title],"[Author A], [Author B], Zhang L",[Journal],2025,Immunoinformatics; LLMs for Clinical Data,[PMID or blank],[DOI or blank],
+[Example: one category] Replace this row with a real paper,"[Author A], [Author B], Zhang L",[Journal name],2025,Immunoinformatics,[PMID e.g. 40395386],,
+[Example: two categories] Separate categories with a semicolon,"Zhang L, [Author A]",[Journal name],2024,Cancer Epidemiology; LLMs for Clinical Data,,[DOI e.g. 10.1000/xyz123],
+[Example: no category] Leave the cell empty and the paper is listed under Other,"[Author A], Zhang L",[Journal name],2023,,,,
